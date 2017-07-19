@@ -18,5 +18,7 @@ Or install it yourself as:
 
     $ gem install collection_utils
 
-Require this file by 
-``` require 'collection_utils'```
+Require this gem by adding 
+```ruby
+ require 'collection_utils'
+```
