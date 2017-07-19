@@ -15,3 +15,13 @@ and later push elements in the stack using
 stack.push(1)
 ```
 
+Remove the element to using pop()
+
+```ruby
+stack = CollectionUtils::Stack.new()
+stack.push(1)
+stack.push(2)
+stack.push(3)
+top_element  = stack.pop() #top_element will be 3
+```
+
