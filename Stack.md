@@ -22,6 +22,12 @@ stack = CollectionUtils::Stack.new()
 stack.push(1)
 stack.push(2)
 stack.push(3)
-top_element  = stack.pop() #top_element will be 3
+top_element  = stack.pop() #top_element will be 3 and stack will be [1,2]
+```
+See the top element without removing it
+
+```ruby
+stack = CollectionUtils::Stack.new([1,2,3])
+top_element  = stack.peek() #top_element will be 3 and stack will be [1,2,3]
 ```
 
