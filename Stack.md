@@ -15,7 +15,7 @@ and later **push** elements in the stack using
 stack.push(1)
 ```
 
-Remove the element to using **pop()**
+Remove the element to using **pop**
 
 ```ruby
 stack = CollectionUtils::Stack.new()
