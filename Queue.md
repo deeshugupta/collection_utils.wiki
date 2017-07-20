@@ -15,7 +15,7 @@ and later **enqueue** elements in the queue using
 queue.enqueue(1)
 ```
 
-Remove the element to using **dequeue()**
+Remove the element to using **dequeue**
 
 ```ruby
 queue = CollectionUtils::Queue.new()
