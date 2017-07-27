@@ -2,7 +2,7 @@ Queue follows FIFO methodology and provides various methods to access the values
 Using CollectionUtils we can define a queue in this way
 
 ```ruby
-queue = CollectionUtils::Queue.new([1,2 ,"stack is awesome"])
+queue = CollectionUtils::Queue.new([1,2 ,"queue is awesome"])
 ```
 
 you can also define it like this
