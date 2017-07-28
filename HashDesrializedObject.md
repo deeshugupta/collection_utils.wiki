@@ -38,3 +38,9 @@ obj = HashDeserializedObject.new
 obj.query.matchAll #will convert everything to snake_case
 obj.get_serialized_hash #{query: {match_all: {}}}
 ```
+
+Use **to_hash_deserialized_object** to convert Hash object to **HashDeserializedObject** directly
+```ruby
+obj = {query: {bool: {must: {match: {name: "deepanshu"}}}}}.to_hash_deserialized_object
+obj.query.bool.must.match.name #deepanshu
+```
